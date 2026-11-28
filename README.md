@@ -28,7 +28,7 @@
 | Project | Skills Used | Description | 
 |---|---|---|
 | 🛍️ [Mall Customer Segmentation](https://github.com/MichaelArellanox/Customer-Segmentation/tree/main) | Exploratoy analysis, visualizations, clustering, univariate analysis, and bivariate analysis |  Analyzed mall customer data set using a univariate and bivariate analysis to identify target customers and groups for market strategies. | 
-| Loan Approval |  |  |  
+| 💸 [Loan Approval Analysis](https://github.com/MichaelArellanox/Loan-Approval/blob/main/README.md) |Exploratory Analysis, visualizations, Data cleaning  | Explored a loan data set to determine the group that would most likely be approved for a loan.  |  
 | Project 3 |  |  |  
 
 ***
