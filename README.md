@@ -16,7 +16,7 @@
 | 🏨 [Hotel Booking Data](https://github.com/MichaelArellanox/Hotel-Data) | Revenue Analysis, data visualization | I analyzed stakeholder questions relating to hotel booking data, like revenue growth, average daily rates, parking percentages, and discounts. | 
 | 📈 [Absenteeism Analysis](https://github.com/MichaelArellanox/Absenteeism-Analysis/tree/main) | Data querying, financial analysis, problem solving, data visualization  | Responing to HR requests on absenteeism and analyzing employee data to determine wage increases and eligibiltiy for certain bonuses  |  
 | 🏘️ [Nashville Housing Data](https://github.com/MichaelArellanox/Nashville-Housing-Data) | Data Cleaning  | Cleaning a dataset related to Nashville Housing Information. Data set has over 5,000 records  |  
-| [Sales Analysis](https://github.com/MichaelArellanox/Sales-Analysis/tree/main) | Data cleaning, data visualization, sales analysis | in progress |
+| 📊 [Sales Analysis](https://github.com/MichaelArellanox/Sales-Analysis/tree/main) | Data cleaning, data visualization, sales analysis | in progress |
 | Health Data Analysis | in progress | in progress |
 ***
 
